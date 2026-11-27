@@ -1,0 +1,17 @@
+{
+    "mode": "All",
+    "policyRule": {
+        "if": {
+            "allOf": [
+                {
+                    "field": "type",
+                    "equals": "Microsoft.CognitiveServices/accounts/deployments"
+                },
+                {
+                    "field": "Microsoft.CognitiveServices/accounts/deployments/sku.name",
+                    "equals": "GlobalStandard"
+                }
+            ]
+        }
+    }
+}
